@@ -23,7 +23,6 @@ pnpm-debug.log*
 
 # local env files
 .env*.local
-.env
 *.db
 *.db-journal
 
@@ -36,7 +35,6 @@ next-env.d.ts
 
 # IDEs
 .idea/
-.vscode/
 *.swp
 *.swo
 Thumbs.db
@@ -46,3 +44,4 @@ logs
 *.log
 /arduino/
 node_modules
+config.bat
